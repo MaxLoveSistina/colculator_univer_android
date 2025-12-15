@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Геймерско-хакерская палитра -->
+    <color name="black">#FF000000</color>
+    <color name="neon_red">#FFFF0033</color>
+    <color name="neon_blue">#FF0088FF</color>
+    <color name="matrix_green">#FF00FF44</color>
+    <color name="electric_purple">#FFAA00FF</color>
+    <color name="cyber_yellow">#FFFFFF00</color>
+
+    <!-- Фоны с градиентным эффектом -->
+    <color name="display_bg">#FF0D0D0D</color>
+    <color name="keyboard_bg">#FF151515</color>
+    <color name="button_bg_dark">#FF1A1A1A</color>
+</resources>

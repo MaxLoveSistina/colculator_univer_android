@@ -1,0 +1,17 @@
+<resources>
+    <style name="AnimeButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">@drawable/button_anime_bg</item>
+        <item name="android:elevation">4dp</item>
+        <item name="android:translationZ">2dp</item>
+    </style>
+
+    <style name="AnimeButtonStyle.Number" parent="AnimeButtonStyle">
+        <item name="android:backgroundTint">#333344</item>
+    </style>
+
+    <style name="AnimeButtonStyle.Equals" parent="AnimeButtonStyle">
+        <item name="android:backgroundTint">#FF6B9E</item>
+    </style>
+</resources>
